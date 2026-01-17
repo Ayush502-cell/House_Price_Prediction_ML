@@ -1,0 +1,62 @@
+.result-card {
+  margin-top: 30px;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.prediction-result {
+  text-align: center;
+}
+
+.prediction-result h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.price-display {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #667eea;
+  margin: 20px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.price-note {
+  color: #666;
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+.error-message {
+  text-align: center;
+  color: #d32f2f;
+}
+
+.error-message h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.error-message p {
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .price-display {
+    font-size: 2rem;
+  }
+}
